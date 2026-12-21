@@ -119,13 +119,10 @@ else:
         Short = False
 
 
-print(len(account))
-print(len(price))
-price['account'] = account
-x = price['account'].iloc[-1]
-print(x)
 
-print(price['Buy'].sum(), price['Sell'].sum())
+price['account'] = account
+
+print(price['account'].iloc[-1])
 print(f"Opened = {opened}, closed = {closed}, no signal = {no_signal}")
 price['account']
 plt.figure(figsize=(12,6))
